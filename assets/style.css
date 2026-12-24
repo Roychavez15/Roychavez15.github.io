@@ -123,3 +123,6 @@ h2{font-size:clamp(1.7rem,3vw,2.3rem);color:var(--navy);line-height:1.2;margin-b
   .b1{left:-10px}.b2{right:-10px}
   .sec{padding:64px 0}
 }
+
+.foot a{color:#7fe0dc}
+.foot a:hover{text-decoration:underline}
